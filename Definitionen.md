@@ -7,18 +7,20 @@
 ### Besucher:
 -	Wenn nicht eingeloggt oder registriert
 -	Soll öffentliche Events (eingeschränkt) einsehen können
-### Nutzer / Person (abstrakte Klasse?):
--	Für Veranstalter, Teilnehmer, Interessent ?
+### Nutzer:
+-	übergeordnete Bezeichnung für jemanden der auf der Plattform registriert ist 
+-       Ein Nutzer kann niemals gleichzeitig auch Besucher sein
+-       Für Veranstalter, Teilnehmer, Interessent 
 ### Veranstalter:
 -	Ersteller eines Erlebnis
 -	Vormals „Creator“
 ### Teilnehmer:
 -	Vormals „Consumer“
--	Sobald ich mich auf ein Erlebnis anmelde -> Teilnehmer
+-	Sobald ich mich auf ein Erlebnis anmelde => Teilnehmer
 -	Möglichkeit zur Abmeldung -> kein Teilnehmer mehr
 ### Interessent:
 -	Vormals „Consumer“
--	Frage: Herz-Button oder Stern-Button („merken“) -> Interessent? Oder per Default Interessent wenn ich mich noch nicht zu einem Erlebnis angemeldet habe?
+-	Frage: Herz-Button oder Stern-Button („merken“) ==> Interessent
 
 ## Offene Fragen:
 #### Fragen über Bezahlung?:
@@ -50,13 +52,3 @@
 -	Anhand dieser Tags wird vorgefilter
 -	Liste an vorgefertigten Tags
 -	Option neue Tagvorschläge senden
-
-
-27.02.2024 - neues Naming
-Teilnehmer  auf ein Erlebnis angemeldeter User
-Veranstalter  Erlebnisersteller
-Interessent  Der wo’s Herzle klickt hot (auf ein Erlebnis)
-Besucher  schaut sich die öffentlichen Events an
-Nutzer  übergeordnete Bezeichnung für jemanden der auf der Plattform registriert ist 
-Nebenbedingung:
-•	Ein Nutzer kann niemals gleichzeitig auch Besucher sein
