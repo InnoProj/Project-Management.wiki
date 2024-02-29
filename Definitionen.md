@@ -9,8 +9,8 @@
 -	Soll öffentliche Events (eingeschränkt) einsehen können
 ### Nutzer:
 -	übergeordnete Bezeichnung für jemanden der auf der Plattform registriert ist 
--       Ein Nutzer kann niemals gleichzeitig auch Besucher sein
--       Für Veranstalter, Teilnehmer, Interessent 
+- Ein Nutzer kann niemals gleichzeitig auch Besucher sein
+- Für Veranstalter, Teilnehmer, Interessent 
 ### Veranstalter:
 -	Ersteller eines Erlebnis
 -	Vormals „Creator“
