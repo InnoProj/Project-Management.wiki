@@ -21,6 +21,7 @@
 ### Interessent:
 -	Vormals „Consumer“
 -	Frage: Herz-Button oder Stern-Button („merken“) ==> Interessent
+-	solange man Events auf seiner "Merken-Liste" hat ist man Interessent (auch wenn die Veranstaltungen bereits vergangen sind)
 
 ## Offene Fragen:
 #### Fragen über Bezahlung?:
